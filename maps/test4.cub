@@ -1,0 +1,13 @@
+NO ./textures/door.xpm
+SO ./textures/stone.xpm
+EA ./textures/brick.xpm
+WE ./textures/cave.xpm
+
+C 135,206,235
+F 100,180,50
+
+1111111
+1010101
+100N001
+1000001
+1111111
